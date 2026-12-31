@@ -4,8 +4,8 @@ source "https://rubygems.org"
 gem "rails", "~> 8.0.0"
 # Rails 8.0 passes quirks_mode when encoding session cookies.
 gem "json", "~> 2.0"
-# The modern asset pipeline for Rails [https://github.com/rails/propshaft]
-gem "propshaft"
+gem "sprockets"
+gem "sprockets-rails"
 # Use sqlite3 as the database for Active Record
 gem "sqlite3", ">= 2.1"
 # Use the Puma web server [https://github.com/puma/puma]
@@ -58,3 +58,6 @@ end
 group :test do
   # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
 end
+
+gem "react-rails", "~> 2.7.1"
+gem "connection_pool", "~> 2.4"
