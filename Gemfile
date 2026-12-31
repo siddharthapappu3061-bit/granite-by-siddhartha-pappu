@@ -3,7 +3,7 @@ source "https://rubygems.org"
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 8.0.0"
 # Rails 8.0 passes quirks_mode when encoding session cookies.
-gem "json", "~> 2.0"
+gem "json", "~> 3.3"
 gem "sprockets"
 gem "sprockets-rails"
 # Use sqlite3 as the database for Active Record
