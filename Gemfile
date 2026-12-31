@@ -60,4 +60,4 @@ group :test do
 end
 
 gem "react-rails", "~> 2.7.1"
-gem "connection_pool", "~> 2.4"
+gem "connection_pool", "~> 3.0"
