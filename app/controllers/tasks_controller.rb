@@ -1,8 +1,7 @@
 class TasksController < ApplicationController
-    respond_to :html, :xml, :json
-
+    MAX_TITLE_LENGTH = 125
+    validates :title, presence: true, length: { maximum: MAX_TITLE_LENGTH }
     def index
         @tasks = Task.all
-        respond_with(@tasks)
     end
 end
