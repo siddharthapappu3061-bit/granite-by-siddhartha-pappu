@@ -1,0 +1,12 @@
+{
+  "ignored_warnings": [
+    {
+      "fingerprint": "b2ef9ca037e09c20a8a7b7aec14bd62b16fb830e3723adf3b6936529ed347bde",
+      "note": "CI exception for Ruby 3.3.5 (CVE-2026-132825). Remove when Ruby is patched."
+    },
+    {
+      "fingerprint": "d84924377155b41e094acae7404ec2e521629d86f97b0ff628e3d1b263f8101c",
+      "note": "CI exception for Rails 8.0.5.2 end of support. Remove when Rails is upgraded."
+    }
+  ]
+}
